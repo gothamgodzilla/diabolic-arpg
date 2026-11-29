@@ -138,3 +138,15 @@ Epic Launcher → UE 5.5 → Blank C++ Diabolic desktop no starter. Close editor
 ```
 
 See `ue/MAC_M4_BUILD.md` for full context.
+
+## 2026-11-29 10:55 AM EST
+
+**Review of latest (7d39d34, 2026-11-28 12:12 PM EST):** docs-only. Files changed: DEVLOG.md only (prior ae2ea9c also DEVLOG-only). No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/. Blocker unchanged: no Diabolic.uproject; no Diabolic.Build.cs with GameplayAbilities/GameplayTags/GameplayTasks; GameplayAbilities plugin not enabled; module does not compile.
+
+### Today's objectives
+
+1. **Deep work (one feature):** Create Diabolic.uproject + Diabolic.Build.cs (GameplayAbilities, GameplayTags, GameplayTasks) + enable GameplayAbilities plugin so existing combat sources compile green (UE 5.5, Mac Development).
+2. Polish (only if 1 is green): pawn setup.
+3. Polish (only if 1 is green): melee + scarab.
+
+**Protocol:** Deep work 3-5h, no Discord or X. Polish 2-4h. Last 20 min: commit, push, write tomorrow's bullets; copy back to ue/ excluding Binaries/Intermediate/Saved/DerivedDataCache.
