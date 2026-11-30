@@ -1,5 +1,30 @@
 # DIABOLIC ARPG — DEVLOG
 
+## 2026-11-30 09:11 AM PST / 12:11 PM EST
+
+**Review of latest (1e46cea, 2026-11-30 10:58 AM EST):** docs-only. Reviewed prior docs-only commit 90b29af. Files changed: DEVLOG.md only (+14 lines). No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}. Blocker unchanged: no Diabolic.uproject exists; no Diabolic.Build.cs with GameplayAbilities/GameplayTags/GameplayTasks; GameplayAbilities plugin not enabled; combat sources not linked; module does not compile.
+
+### Today's objectives
+
+1. **Deep work (one feature):** Create Diabolic.uproject (Blank C++ desktop, no starter content) + enable GameplayAbilities plugin + add modules to Build.cs + GenerateProjectFiles.sh + Build.sh DiabolicEditor Mac Development so combat sources compile and link. Green compile is the only shippable artifact.
+
+2. Polish (only if 1 is green): pawn setup.
+
+3. Polish (only if 1 is green): melee + scarab.
+
+**Rules:** No Discord. No X during deep work. Green compile is the only shippable artifact. Copy project files back to repo ue/ excluding Binaries/Intermediate.
+
+### Exact Mac commands if still blocked
+
+Epic Launcher → UE 5.5 → Blank C++ Diabolic desktop no starter. Close editor. Copy combat sources from `ue/Source/Diabolic/Combat/`. Add modules to `Diabolic.Build.cs`. Enable GameplayAbilities plugin in `.uproject`. Then:
+
+```bash
+"/Users/Shared/Epic Games/UE_5.5/Engine/Build/BatchFiles/Mac/GenerateProjectFiles.sh" -project="$HOME/dev/Diabolic/Diabolic.uproject" -game
+"/Users/Shared/Epic Games/UE_5.5/Engine/Build/BatchFiles/Mac/Build.sh" DiabolicEditor Mac Development -project="$HOME/dev/Diabolic/Diabolic.uproject"
+```
+
+See `ue/MAC_M4_BUILD.md` for full context.
+
 ## 2026-11-30 10:57 AM EST
 
 **Review of latest (90b29af, 2026-11-29 12:14 PM EST):** docs-only. Since the previous entry only DEVLOG.md changed (commits d3c4dfc, 90b29af). No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}.
