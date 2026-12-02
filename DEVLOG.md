@@ -1,5 +1,18 @@
 # DIABOLIC ARPG — DEVLOG
 
+## 2026-12-02 10:59 AM EST
+
+**Review:** Latest commit 583fc61 (Dec 1) and 75aea3e are docs-only. Files changed: DEVLOG.md only. No UE progress; nothing new landed on main since.
+
+**Blocker status:** Diabolic.uproject missing. Diabolic.Build.cs (GameplayAbilities/GameplayTags/GameplayTasks) missing. GameplayAbilities plugin not enabled. ue/ holds only MAC_M4_BUILD.md and Source/Diabolic/Combat sources. Module does not compile.
+
+### Today's objectives
+1. **Deep work (one feature):** Diabolic.uproject + GAS modules/plugin enablement, green compile on M4 Max. Only shippable artifact.
+2. Polish (only if 1 is green): pawn setup.
+3. Polish (only if 1 is green): melee + scarab.
+
+**Protocol:** Deep work 3-5h, no Discord or X. Polish 2-4h. Last 20 min: commit, push, write tomorrow's bullets. Copy back to ue/ excluding Binaries/Intermediate/Saved/DerivedDataCache.
+
 ## 2026-12-01 09:13 AM PST / 12:13 PM EST
 
 **Review of latest:** docs-only (prior Dec 1 10:59 AM EST entry and Nov 30 commits). Files changed: DEVLOG.md only. No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}. Blocker unchanged: no Diabolic.uproject exists; no Diabolic.Build.cs with GameplayAbilities/GameplayTags/GameplayTasks; GameplayAbilities plugin not enabled; combat sources not linked; module does not compile.
