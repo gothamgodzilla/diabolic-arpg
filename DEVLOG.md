@@ -289,3 +289,17 @@ See `ue/MAC_M4_BUILD.md` for full context.
 3. Polish (only if 1 is green): melee + scarab; next feature after green: PvP hit camera distortion.
 
 **Protocol:** deep work 3-5h, no Discord or X; polish 2-4h; last 20 min: commit, push, write tomorrow's bullets; copy back to ue/ excluding Binaries/Intermediate/Saved/DerivedDataCache.
+
+## 2026-12-03 11:05 AM EST
+
+**Review:** Latest commit 28d0f76 (2026-12-02) is docs-only; prior d28dd7c and 583fc61 also docs-only. Files changed: DEVLOG.md only. No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}.
+
+**Blocker status:** Diabolic.uproject missing. Diabolic.Build.cs (GameplayAbilities/GameplayTags/GameplayTasks) missing. GameplayAbilities plugin not enabled. Combat sources not linked; module does not compile.
+
+### Today's objectives
+
+1. **Deep work (one feature):** Diabolic.uproject + GAS green compile (Blank C++, enable GameplayAbilities, Build.cs modules, GenerateProjectFiles.sh + Build.sh DiabolicEditor Mac Development). Green compile is the only shippable artifact.
+2. Polish (only if 1 is green): pawn setup.
+3. Polish (only if 1 is green): melee + scarab, then PvP hit camera distortion.
+
+**Protocol:** Deep work 3-5h, no Discord or X. Polish 2-4h. Last 20 min: commit, push, update DEVLOG, write tomorrow's bullets. Copy project files back to ue/ excluding Binaries/Intermediate/Saved/DerivedDataCache.
