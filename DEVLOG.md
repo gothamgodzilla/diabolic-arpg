@@ -1,5 +1,19 @@
 # DIABOLIC ARPG — DEVLOG
 
+## 2026-12-06 10:57 AM EST
+
+**Review:** Latest commit e019a1b (2026-12-05, devlog-only) follows 181aec2 (also devlog-only). Files changed: DEVLOG.md only. Docs-only; no UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}.
+
+**Blocker status:** Diabolic.uproject missing; Diabolic.Build.cs (GameplayAbilities/GameplayTags/GameplayTasks) missing; GameplayAbilities plugin not enabled; no compile.
+
+### Today's objectives
+
+1. **Deep work (one feature):** Create Diabolic.uproject (Blank C++, UE 5.5) + enable GameplayAbilities plugin + Diabolic.Build.cs with GameplayAbilities/GameplayTags/GameplayTasks, so the combat sources compile and link (GenerateProjectFiles.sh + Build.sh DiabolicEditor Mac Development). Green compile is the only shippable artifact.
+2. Polish (only if 1 is green): pawn setup.
+3. Polish (only if 1 is green): melee + scarab.
+
+**Protocol:** Deep work 3-5h, no Discord or X. Polish 2-4h. Last 20 min: commit, push, write tomorrow's bullets. Copy back to ue/ excluding Binaries/Intermediate/Saved/DerivedDataCache.
+
 ## 2026-12-05 09:09 AM PST
 
 **Review:** Latest commit 181aec2 (2026-12-05 ~08:01 AM PST) is docs-only. Reviewed prior 2ff5743 (also docs-only). Files changed: DEVLOG.md only. No UE progress. ue/ still contains only MAC_M4_BUILD.md + Source/Diabolic/Combat/{DiabolicAttributeSet,DiabolicDamageExecution}.{h,cpp}.
